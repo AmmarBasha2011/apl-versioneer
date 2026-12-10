@@ -3,7 +3,7 @@
  "package": "versioneer",
  "version": "1.0.0",
  "title": "مكتبة versioneer للغة APL",
- "description": "مكتبة versioneer للغة APL. كلمات عربية للغة APL تلف حزمة versioneer.",
+ "description": "إدارة أرقام الإصدارات من نظام التحكّم بأسماء عربية: الوسوم والملفات.",
  "entry": "versioneer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
